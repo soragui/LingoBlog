@@ -7,16 +7,16 @@ export default function PlayerPage() {
   const episode = podcasts[1]; // "Mastering Cross-Cultural Negotiations"
 
   return (
-    <div className="px-4">
-      <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+    <div>
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Left: Artwork & Controls */}
-        <section className="md:col-span-4 md:sticky md:top-24 space-y-6">
+        <section className="lg:col-span-4 lg:sticky lg:top-8 space-y-6">
           <ArtworkCard episode={episode} />
           <PlaybackControls />
         </section>
 
         {/* Right: Transcript */}
-        <section className="md:col-span-8">
+        <section className="lg:col-span-8">
           <TranscriptPanel />
         </section>
       </div>

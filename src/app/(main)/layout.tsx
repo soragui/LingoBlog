@@ -16,11 +16,15 @@ export default function MainLayout({
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <div className="max-w-lg mx-auto relative min-h-screen bg-gray-50">
-        <TopAppBar variant={variant} />
-        <main className="pt-20 pb-24">{children}</main>
-        <BottomNav />
-      </div>
+      <TopAppBar variant={variant} />
+      <BottomNav />
+
+      {/* Content: offset for desktop sidebar */}
+      <main className="pt-20 pb-24 md:pt-8 md:pb-8 md:ml-64">
+        <div className="max-w-6xl mx-auto px-4 md:px-8">
+          {children}
+        </div>
+      </main>
     </div>
   );
 }

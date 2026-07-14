@@ -20,7 +20,7 @@ export function TopAppBar({ variant, onMenuClick, onBackClick }: TopAppBarProps)
 
   return (
     <header
-      className={`fixed top-0 w-full z-50 bg-white border-gray-200 flex items-center justify-between px-4 h-16 transition-shadow ${
+      className={`md:hidden fixed top-0 inset-x-0 z-50 bg-white border-gray-200 flex items-center justify-between px-4 h-16 transition-shadow ${
         scrolled ? "shadow-md border-b-0" : "border-b"
       }`}
     >
