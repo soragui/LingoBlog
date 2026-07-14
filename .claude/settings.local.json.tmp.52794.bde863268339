@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__stitch__list_projects",
+      "Bash(python3 -c ' *)",
+      "mcp__stitch__get_project",
+      "mcp__stitch__list_screens",
+      "mcp__stitch__list_design_systems",
+      "mcp__stitch__get_screen",
+      "Bash(curl -sL -o screen1.html \"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzcwMDkxMTVlMDU2YTQ0NzViYWEzNmY0NTNkZGY4MWVlEgsSBxC-8MH6sAMYAZIBIwoKcHJvamVjdF9pZBIVQhM4NDgzNzE2MjA2MDc3NjEyMTc2&filename=&opi=89354086\")",
+      "Bash(curl -sL -o screen2.html \"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2I1YjgwODY2ZDI1MDQ0YjJiYWYyMmVkNTI1OGE1YzEzEgsSBxC-8MH6sAMYAZIBIwoKcHJvamVjdF9pZBIVQhM4NDgzNzE2MjA2MDc3NjEyMTc2&filename=&opi=89354086\")",
+      "Bash(curl -sL -o screen3.html \"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2VmNjQ4OWZmZjExODQ3NDA5YWJjYjFiOWJmZDUzNTFiEgsSBxC-8MH6sAMYAZIBIwoKcHJvamVjdF9pZBIVQhM4NDgzNzE2MjA2MDc3NjEyMTc2&filename=&opi=89354086\")",
+      "Bash(curl -sL -o screen1.png \"https://lh3.googleusercontent.com/aida/AP1WRLuYwz6DmTkuZCeJucWREmT3hCcG7vsPAJ4NuZ0eHv0dv6EHOrEIbqnDmz9YRdkPpV_00NxP49LDcibON4A9lvTmQzPQq87LyzCpnkt0NqykrZ92_pxmjlTOmslD5yLmZMbfpPf5VtcJzmSHj6VIkR1syEeX6_PgB3v6mrZQZQz-hjGuKqjiUr3O2a9R-HQKH4369lkTtJutCoOOt2fdB9G6lTY7LYek8dZPz8k3SQb_Coo7asMVOwvqOG8\")",
+      "Bash(curl -sL -o screen2.png \"https://lh3.googleusercontent.com/aida/AP1WRLsNaL1lvk6DL4UdK2Hbjr0ZH0Mu51xgEJeGqnt890z6mgSJJqhSv78QpbFlQcHSrYc2rPFvOz86oSdpAQk7VxPbELD1hO34xqwdJF45V7NeU1DuyyHie7qa4ngMmnacPRqFG3avG0JX_dKsGpSybY2u69r36aJmqcEBl41Ll50X0Etj6x_iEGSfKc17EOHhmUQP_l5c78SSUBVaonWS22NiQCdMnrqzbcfY8lOYRpDePNuVqTfmw4hZMw\")",
+      "Bash(curl -sL -o screen3.png \"https://lh3.googleusercontent.com/aida/AP1WRLuiAXsTNulLgGD0qlgcwloKIFajrDaEje3Jux6zhsX1S-CPnQW7uFT6fdHwhUMYaW9cGyaKVw7LAkMLQ1Hbl4MGpGa_eUPqzBYnQkSJNMIPsF-LE_vrN7bRNGXYxEIDSG8FCF5Gs_KSSzqCc0l_RMSg1dh3q17rBpi3A4FodcfLpoTP_h0cU5mqqsQX03uDaQed9Coc9MBkkFjC3orHlnQ5zX4K8gQo_FfluVYT3O-IS73ovaR8AI80Qzk\")",
+      "Bash(/home/soragui/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/task-brief *)",
+      "Bash(npx create-next-app@latest *)",
+      "Read(//tmp/**)",
+      "Bash(rm -rf nextjs-temp)",
+      "Bash(cp -r /tmp/nextjs-temp/. /home/soragui/Work/open_learn/nextjs/)",
+      "Bash(cp /tmp/nextjs-temp/.gitignore /home/soragui/Work/open_learn/nextjs/)",
+      "Bash(rm -rf /tmp/nextjs-temp)",
+      "Bash(npm install *)",
+      "Bash(git init *)",
+      "Bash(npx tsc *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'chore: scaffold Next.js project with Tailwind CSS and TypeScript *)"
+    ]
+  }
+}
